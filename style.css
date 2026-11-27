@@ -46,10 +46,11 @@ header {
   align-items: center;
 }
 
-.brand h1 {
+.brand  {
   color: var(--dark);
   font-size: 28px;
   line-height: 1.2;
+  font-weight: bold;
 }
 
 .brand-dark {
@@ -114,7 +115,7 @@ header nav a:hover {
   padding: 60px 30px;
 }
 
-.hero h2 {
+.hero h1 {
   color: var(--white);
   font-size: 40px;
   max-width: 600px;
